@@ -13,12 +13,12 @@ Each one comes with a plain-English write-up.
 
 | Tool | Checks for | Write-up |
 |---|---|---|
-| [Cisco ASA / FTD VPN check](https://github.com/raikoit/security-tools/tree/main/cisco-asa-cve-2026-131524) | CVE-2026-131524 (CVSS 10.0, exploited) | [Guide](https://raikoit.com/cisco-asa-ftd-vpn-vulnerability-cve-2026-131524/) |
-| [NemesIIS check for IIS servers](https://github.com/raikoit/security-tools/tree/main/nemesiis-cve-2026-142748) | CVE-2026-142748 + CVE-2026-105519, stolen machine keys, web shells | [Guide](https://raikoit.com/nemesiis-iis-vulnerability-cve-2026-142748/) |
-| [FortiWeb backdoor-admin audit](https://github.com/raikoit/security-tools/tree/main/fortiweb-cve-2026-142383) | CVE-2026-142383 rogue admin accounts | [Guide](https://raikoit.com/fortiweb-vulnerability-cve-2026-142383/) |
-| [December 2026 Windows & SQL Server patch check](https://github.com/raikoit/security-tools/tree/main/windows-december-2026-patches) | CVE-2026-125554 (NetBIOS), CVE-2026-133381 (SQL Server) | [Guide](https://raikoit.com/windows-netbios-cve-2026-125554-sql-server-cve-2026-133381/) |
+| [Cisco ASA / FTD VPN check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check) | CVE-2026-131524 (CVSS 10.0, exploited) | [Guide](https://raikoit.com/cisco-asa-ftd-vpn-vulnerability-cve-2026-131524/) |
+| [NemesIIS check for IIS servers](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) | CVE-2026-142748 + CVE-2026-105519, stolen machine keys, web shells | [Guide](https://raikoit.com/nemesiis-iis-vulnerability-cve-2026-142748/) |
+| [FortiWeb backdoor-admin audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit) | CVE-2026-142383 rogue admin accounts | [Guide](https://raikoit.com/fortiweb-vulnerability-cve-2026-142383/) |
+| [December 2026 Windows & SQL Server patch check](https://github.com/raikoit/december-2026-windows-patch-check) | CVE-2026-125554 (NetBIOS), CVE-2026-133381 (SQL Server) | [Guide](https://raikoit.com/windows-netbios-cve-2026-125554-sql-server-cve-2026-133381/) |
 
-All tools live in [raikoit/security-tools](https://github.com/raikoit/security-tools). They only detect; they never exploit.
+Each tool has its own repository; the full list is in [raikoit/security-tools](https://github.com/raikoit/security-tools). They only detect; they never exploit.
 Scan only systems you own or are authorized to test.
 
 ### 📰 Recent security write-ups
