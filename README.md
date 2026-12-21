@@ -16,6 +16,7 @@ Each one comes with a plain-English write-up.
 | [Cisco ASA / FTD VPN check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check) | CVE-2026-131524 (CVSS 10.0, exploited) | [Guide](https://raikoit.com/cisco-asa-ftd-vpn-vulnerability-cve-2026-131524/) |
 | [NemesIIS check for IIS servers](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) | CVE-2026-142748 + CVE-2026-105519, stolen machine keys, web shells | [Guide](https://raikoit.com/nemesiis-iis-vulnerability-cve-2026-142748/) |
 | [FortiWeb backdoor-admin audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit) | CVE-2026-142383 rogue admin accounts | [Guide](https://raikoit.com/fortiweb-vulnerability-cve-2026-142383/) |
+| [SharePoint Server check](https://github.com/raikoit/CVE-2026-124096-sharepoint-check) | CVE-2026-124096 (SharePoint Server, KB5002953), on-server + remote | [Guide](https://raikoit.com/sharepoint-server-vulnerability-cve-2026-124096/) |
 | [December 2026 Windows & SQL Server patch check](https://github.com/raikoit/december-2026-windows-patch-check) | CVE-2026-125554 (NetBIOS), CVE-2026-133381 (SQL Server) | [Guide](https://raikoit.com/windows-netbios-cve-2026-125554-sql-server-cve-2026-133381/) |
 
 Each tool has its own repository; the full list is in [raikoit/security-tools](https://github.com/raikoit/security-tools). They only detect; they never exploit.
